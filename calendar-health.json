@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-02T07:15:20+00:00",
+  "calendar_url": "https://raw.githubusercontent.com/rickeylau/market-trading-hours/main/market-trading-hours.ics",
+  "sha256": "407d45ac1eecca3b51597cc71d278394b6eb65f2bb76dd18f2491086d50cb8ee",
+  "event_count": 502,
+  "unique_uid_count": 502,
+  "events_today_or_later": 272,
+  "first_event_date": "2026-01-02",
+  "last_event_date": "2027-12-31",
+  "status": "ok",
+  "warnings": []
+}
